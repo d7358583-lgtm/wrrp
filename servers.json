@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "online": "0",
+    "maxonline": "100",
+    "color": "9B2D30",
+    "x2": "false",
+    "key": "1424",
+    "name": "WRRP #1",
+    "firstname": "WRRP",
+    "secondname": "#1",
+    "url": "5.182.4.101",
+    "ip": "5.182.4.101",
+    "port": "1801"
+  }
+]
